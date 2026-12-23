@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@300;400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { background: #14110F; color: #EDE6DA; font-family: "Manrope", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+::selection { background: #D9773A; color: #14110F; }
+:focus-visible { outline: 2px solid #9DBFA8; outline-offset: 3px; border-radius: 4px; }
+
+.container-x { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
+.section { padding-block: clamp(4.5rem, 9vw, 8rem); }
+.h-display { font-family: "Forum", Georgia, serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1.05; }
+
+.btn { display: inline-flex; align-items: center; gap: .55rem; padding: .85rem 1.4rem; border-radius: 999px; font-weight: 600; font-size: .95rem; transition: transform .2s, background .2s, color .2s, border-color .2s; cursor: pointer; }
+.btn:active { transform: scale(.97); }
+.btn-primary { background: #EDE6DA; color: #14110F; }
+.btn-primary:hover { background: #9DBFA8; }
+.btn-ghost { border: 1px solid #3B322B; color: #EDE6DA; }
+.btn-ghost:hover { border-color: #9DBFA8; color: #9DBFA8; }
+
+.field { width: 100%; background: #1D1815; border: 1px solid #3B322B; border-radius: 10px; padding: .8rem .95rem; color: #EDE6DA; font-size: .95rem; transition: border-color .2s; }
+.field:hover { border-color: #5a4d42; }
+.field:focus { border-color: #9DBFA8; outline: none; }
+.field[aria-invalid="true"] { border-color: #D9773A; }
+input[type="range"] { accent-color: #9DBFA8; width: 100%; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+}
